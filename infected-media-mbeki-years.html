@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Infected Media: Television and the Mbeki Years | Sub Culture</title>
+<meta name="description" content="A Sub Culture Deep Cut on HIV/AIDS programming during the Mbeki years, and what happens when the State pays for the story.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,700;0,6..96,900;1,6..96,400;1,6..96,700&family=Instrument+Sans:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --black:#000; --cream:#EFE8DC; --red:#FF3B1D; --cyan:#00D1FF; --blue:#2B3CFF; --yellow:#FFD60A;
+  --serif:"Bodoni Moda","Didot","Bodoni 72",Georgia,serif;
+  --sans:"Instrument Sans","Helvetica Neue",Arial,sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--black);color:var(--cream);font-family:var(--sans);font-size:1.125rem;line-height:1.7;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--yellow);outline-offset:3px}
+.wrap{width:min(100% - 2.5rem,40rem);margin-inline:auto}
+.wide{width:min(100% - 2.5rem,72rem);margin-inline:auto}
+p+p{margin-top:1.15em}
+sup a{text-decoration:none;font-weight:600;color:var(--red);padding:0 .1em}
+.on-red sup a,.on-cyan sup a{color:var(--black)}
+h2{font-family:var(--serif);font-weight:900;font-size:clamp(2.4rem,6vw,4.4rem);line-height:1.02;letter-spacing:-.01em;margin-bottom:1.4rem}
+
+/* nav */
+.nav{position:fixed;inset:0 0 auto 0;z-index:20;display:flex;justify-content:space-between;align-items:center;padding:.6rem 1.25rem;background:rgba(0,0,0,.82);backdrop-filter:blur(8px);border-bottom:1px solid rgba(239,232,220,.18)}
+.nav img{width:44px;height:44px}
+.nav a.back{font-weight:600;font-size:.95rem;text-decoration:none;border:1.5px solid var(--cream);padding:.35rem .9rem;border-radius:99px;transition:background .2s,color .2s}
+.nav a.back:hover{background:var(--cream);color:var(--black)}
+
+/* colour bars */
+.bars{display:flex;height:clamp(18px,3.2vw,34px);width:100%}
+.bars i{flex:1}
+.bars i:nth-child(1){background:var(--cream)}.bars i:nth-child(2){background:var(--yellow)}.bars i:nth-child(3){background:var(--cyan)}
+.bars i:nth-child(4){background:var(--red)}.bars i:nth-child(5){background:var(--blue)}.bars i:nth-child(6){background:#2a2a2a}
+
+/* hero */
+.hero{position:relative;min-height:100svh;display:grid;grid-template-columns:1.1fr .9fr;padding-top:64px;background:var(--black);overflow:hidden}
+.hero-copy{display:flex;flex-direction:column;justify-content:center;padding:3rem clamp(1.25rem,5vw,4.5rem) 6rem}
+.hero-copy .kicker{font-weight:600;color:var(--cyan);margin-bottom:1.2rem}
+.hero h1{font-family:var(--serif);font-weight:900;font-size:clamp(3.6rem,10.5vw,9.4rem);line-height:.88;letter-spacing:-.03em;color:var(--cream)}
+.hero h1 em{display:block;font-style:italic;font-weight:400;color:var(--red);margin-top:.12em}
+.hero .sub{font-family:var(--serif);font-size:clamp(1.3rem,2.6vw,2rem);margin-top:1.6rem;max-width:22ch;line-height:1.2}
+.hero .by{margin-top:1.6rem;font-weight:600;opacity:.8}
+.hero-tv{position:relative;min-height:60vh;overflow:hidden}
+.hero-tv img{width:100%;height:100%;object-fit:cover;object-position:40% 75%;position:absolute;inset:0}
+.hero-tv::after{content:"";position:absolute;inset:0;pointer-events:none;background:repeating-linear-gradient(0deg,rgba(0,0,0,.28) 0 2px,transparent 2px 4px);mix-blend-mode:multiply}
+.hero .bars{position:absolute;left:0;bottom:0}
+@keyframes crt{0%{clip-path:inset(49.5% 0 49.5% 0);filter:brightness(3)}55%{clip-path:inset(49.5% 0 49.5% 0);filter:brightness(3)}100%{clip-path:inset(0 0 0 0);filter:brightness(1)}}
+.hero-tv img{animation:crt 1.3s cubic-bezier(.7,0,.2,1) both}
+@media (max-width:820px){.hero{grid-template-columns:1fr}.hero-tv{min-height:55vh;order:-1;margin-top:-64px}.hero-copy{padding-bottom:5rem}}
+
+/* sections */
+section{padding:clamp(4rem,10vw,8rem) 0}
+.intro{font-family:var(--serif);font-size:clamp(1.5rem,3.4vw,2.35rem);line-height:1.3}
+.on-cream{background:var(--cream);color:var(--black)}
+.on-red{background:var(--red);color:var(--black)}
+.on-cyan{background:var(--cyan);color:var(--black)}
+.tag{display:inline-block;font-weight:600;font-size:.95rem;padding:.2rem .8rem;border-radius:99px;border:1.5px solid currentColor;margin-bottom:1.4rem}
+
+/* durban */
+.durban{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.5rem,4vw,4rem);align-items:center}
+.durban figure{position:relative}
+.durban figure img{width:100%;aspect-ratio:421/475;object-fit:cover}
+.quote-block{background:var(--red);color:var(--black);padding:clamp(1.4rem,3vw,2.4rem);margin:-4rem 0 0 -2.5rem;position:relative;z-index:2;font-family:var(--serif);font-weight:700;font-size:clamp(1.35rem,2.6vw,2rem);line-height:1.18}
+.quote-block sup{font-size:.55em}
+@media (max-width:820px){.durban{grid-template-columns:1fr}.quote-block{margin:-3rem 0 0 1rem}}
+
+/* potato */
+.potato-fig{margin:2.2rem 0 0}
+.potato-fig img{width:100%;border:6px solid var(--black)}
+.potato-fig figcaption{font-size:.95rem;margin-top:.7rem;font-weight:600}
+
+/* ribbon */
+.ribbon{display:grid;grid-template-columns:.8fr 1.2fr;gap:clamp(1.5rem,4vw,4rem);align-items:center}
+.ribbon img{width:100%;max-width:26rem;box-shadow:14px 14px 0 var(--black);margin-inline:auto}
+.ribbon .big{font-family:var(--serif);font-weight:900;font-size:clamp(1.9rem,4.4vw,3.4rem);line-height:1.05;margin-top:1.6rem}
+@media (max-width:820px){.ribbon{grid-template-columns:1fr}}
+
+/* title cards */
+.cards{display:flex;flex-wrap:wrap;gap:.7rem;margin:2rem 0 2rem}
+.cards span{font-family:var(--serif);font-weight:700;font-size:clamp(1.1rem,2.4vw,1.5rem);padding:.45rem 1.1rem;color:var(--black)}
+.cards span:nth-child(1){background:var(--yellow)}.cards span:nth-child(2){background:var(--cyan)}.cards span:nth-child(3){background:var(--red)}
+.cards span:nth-child(4){background:var(--cream)}.cards span:nth-child(5){background:var(--blue);color:var(--cream)}
+.gaz{margin-top:2.4rem}
+.gaz img{width:100%}
+.gaz figcaption,.cap{font-size:.9rem;opacity:.75;margin-top:.6rem}
+
+/* brief */
+.brief{background:var(--black);color:var(--cream);padding:clamp(1.4rem,3vw,2.2rem);margin:2.4rem 0;position:relative}
+.brief h3{font-family:var(--serif);font-size:1.6rem;margin-bottom:1rem;color:var(--yellow)}
+.brief dl{display:grid;grid-template-columns:auto 1fr;gap:.55rem 1.4rem}
+.brief dt{font-weight:600;color:var(--cyan)}
+.brief dd{border-bottom:1.5px dashed rgba(239,232,220,.4);padding-bottom:.3rem}
+.brief::before{content:"";position:absolute;inset:0 auto 0 0;width:8px;background:var(--red)}
+
+/* funding bar */
+.fund{margin:2.4rem 0}
+.fund-bar{display:flex;height:64px;font-weight:600;color:var(--black)}
+.fund-bar div{display:flex;align-items:center;padding:0 1rem;font-size:.95rem;line-height:1.2}
+.fund-bar .gov{flex:1;background:var(--red)}
+.fund-bar .oth{flex:2;background:var(--cyan)}
+
+/* pull quote */
+.pull{font-family:var(--serif);font-weight:900;font-size:clamp(2.2rem,7vw,5.6rem);line-height:1;letter-spacing:-.02em}
+.pull-wrap{background:var(--blue);color:var(--cream);padding:clamp(4rem,10vw,8rem) 0}
+.pull-wrap .pull em{font-style:italic;font-weight:400;color:var(--yellow)}
+
+/* timeline */
+.tl{list-style:none;margin:2rem 0;border-left:4px solid var(--red);padding-left:1.4rem}
+.tl li{position:relative;margin-bottom:1.6rem}
+.tl li::before{content:"";position:absolute;left:calc(-1.4rem - 10px);top:.55rem;width:16px;height:16px;background:var(--black);border:4px solid var(--red);border-radius:50%}
+.tl b{font-family:var(--serif);font-size:1.6rem;display:block;line-height:1.2}
+
+/* radios */
+.radios{position:relative;color:var(--cream);overflow:hidden}
+.radios>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.55}
+.radios::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.85),rgba(2,3,15,.25) 40%,rgba(0,0,0,.9));z-index:1}
+.radios .wrap,.radios .wide{position:relative;z-index:2}
+.qs{font-family:var(--serif);font-size:clamp(1.5rem,3.6vw,2.6rem);line-height:1.2;max-width:30ch}
+.qs p{margin-top:1.4em}
+.qs p:first-child{margin-top:0}
+.qs em{color:var(--yellow)}
+
+/* ending */
+.finale{font-family:var(--serif);font-weight:900;font-size:clamp(2.4rem,7.2vw,6rem);line-height:.98;letter-spacing:-.02em}
+.finale em{font-style:italic;font-weight:400;color:var(--red)}
+.sources{font-size:.92rem;padding:3.5rem 0 4rem;background:var(--black);border-top:1px solid rgba(239,232,220,.2)}
+.sources h3{font-family:var(--serif);font-size:1.5rem;margin-bottom:1rem}
+.sources ol{padding-left:1.3rem}
+.sources li{margin-bottom:.5rem;word-break:break-all;opacity:.85}
+.sources a{color:var(--cyan)}
+.end{text-align:center;padding:0 0 4rem;background:var(--black)}
+.end a{display:inline-block;font-weight:600;text-decoration:none;background:var(--cream);color:var(--black);padding:.8rem 1.6rem;border-radius:99px;margin-top:2rem}
+.end a:hover{background:var(--yellow)}
+.end p{font-family:var(--serif);font-style:italic;font-size:1.4rem;margin-top:2.4rem}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.hero-tv img{animation:none}}
+</style>
+</head>
+<body>
+
+<nav class="nav">
+  <a href="https://lmaxsub.github.io/Sub-Culture-Media/" aria-label="Sub Culture home"><img src="infected-logo.png" alt="Sub Culture"></a>
+  <a class="back" href="https://lmaxsub.github.io/Sub-Culture-Media/">All articles</a>
+</nav>
+
+<header class="hero">
+  <div class="hero-copy">
+    <p class="kicker">Sub Culture Deep Cuts presents</p>
+    <h1>Infected <em>Media</em></h1>
+    <p class="sub">Television and the Mbeki years</p>
+    <p class="by">By Sub Culture</p>
+  </div>
+  <div class="hero-tv"><img src="infected-tv.jpg" alt="An old wood-panelled television set glowing pale blue on a shelf"></div>
+  <div class="bars" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+</header>
+
+<section>
+  <div class="wrap">
+    <p class="intro">What would President Thabo Mbeki, African potatoes and television have in common? The answer is a peculiar one. This Sub Culture Deep Cut will look at the exponential rise of HIV/AIDS programming during the Mbeki years, as well as the relationship between the State and service providers.</p>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="wide durban">
+    <figure>
+      <img src="infected-mbeki.jpg" alt="Halftone portrait of Thabo Mbeki in cyan on black">
+      <blockquote class="quote-block">“Aids is brought about by the collapse of the immune system – but not because of a virus.”<sup><a href="#fn1">1</a></sup></blockquote>
+    </figure>
+    <div>
+      <span class="tag">Durban, 2000</span>
+      <p>Picture this: you are President Thabo Mbeki, the year is 2000 and you are in Durban, which was hosting the International AIDS Conference. Despite bringing together and consulting experts in their fields about AIDS, you elect to reject scientific wisdom and are recorded as stating the line above.</p>
+      <p>Your argument is that the causes of AIDS stem from poverty, bad nourishment and general ill-health.<sup><a href="#fn2">2</a></sup></p>
+    </div>
+  </div>
+</section>
+
+<section class="on-cream">
+  <div class="wrap">
+    <span class="tag">The cure cabinet</span>
+    <h2>Lemon, beetroot, garlic and the infamous African potato.</h2>
+    <p>Your Minister of Health doubles down on your points and promotes lemon, beetroot, garlic and the infamous African potatoes as cures for AIDS.<sup><a href="#fn3">3</a></sup> The world resents you. Years later, it is determined that your policies and stance on HIV/AIDS are responsible for over 300&nbsp;000 deaths in the country that you took an oath to protect.</p>
+    <figure class="potato-fig">
+      <img src="infected-potatoes.jpg" alt="Farmers kneeling over a freshly dug field of potatoes under a blue sky">
+      <figcaption>Not <em>that</em> potato, but potatoes all the same.<sup><a href="#fn5">5</a></sup></figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="on-red">
+  <div class="wide ribbon">
+    <img src="infected-ribbon.jpg" alt="A hand holding a red ribbon against a plain wall">
+    <div>
+      <span class="tag">The pivot</span>
+      <p>Feeling the backlash, home and away, you decide to throw your weight behind an initiative which was created by your predecessor, and is used all over the world: you decide to increase the number of programmes that address HIV/AIDS.</p>
+      <p class="big">Through entertainment comes information, and this is your strategy.</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <span class="tag">Now showing</span>
+    <h2>If you wanted to be paid and famous…</h2>
+    <p>Soul Buddyz, Tsha Tsha, Yizo Yizo, Takalani Sesame and Gaz’lam are examples of what is mandatory when accepting State tenders: if you wanted to be paid and famous, you subscribed to certain terms and conditions.</p>
+    <div class="cards" aria-label="Programmes"><span>Soul Buddyz</span><span>Tsha Tsha</span><span>Yizo Yizo</span><span>Takalani Sesame</span><span>Gaz’lam!</span></div>
+    <p>Television became a pivotal tool in challenging stigma while the State had its position challenged in the courts. Testing was encouraged during this period and the humanisation of people living with HIV/AIDS was heavily promoted.</p>
+  </div>
+  <div class="wrap gaz">
+    <figure>
+      <img src="infected-gazlam.jpg" alt="The Gaz’lam title card, recoloured in yellow and black">
+      <figcaption>Gaz’lam! title card.<sup><a href="#fn4">4</a></sup></figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="on-cream">
+  <div class="wrap">
+    <span class="tag">The mandate</span>
+    <h2>How a brief becomes a broadcast.</h2>
+    <p>The SABC had an educational mandate, and government saw great value in using broadcasting to address social and development priorities of national interest.</p>
+    <p>Independent production companies, educational organisations and non-governmental institutions increasingly found opportunities to develop programmes around issues that government and public institutions considered important.</p>
+    <p>The broadcaster identified educational programming requirements, developed commissioning briefs and invited independent production companies to submit proposals.</p>
+    <div class="brief" role="group" aria-label="What a commissioning brief set out">
+      <h3>Commissioning brief</h3>
+      <dl>
+        <dt>Subjects</dt><dd>The issues to be addressed</dd>
+        <dt>Objectives</dt><dd>What the programme should achieve</dd>
+        <dt>Audiences</dt><dd>Who it is meant to reach</dd>
+        <dt>Formats</dt><dd>Preferred, in some instances</dd>
+      </dl>
+    </div>
+    <p>According to a 2005 UNAIDS publication, SABC Education developed its programme briefs in accordance with national priorities. It also received approximately one third of its funding from government, with the remainder coming from sponsorship and fundraising.</p>
+    <div class="fund" role="img" aria-label="Approximately one third government funding, two thirds sponsorship and fundraising">
+      <div class="fund-bar"><div class="gov">About a third: government</div><div class="oth">The rest: sponsorship and fundraising</div></div>
+    </div>
+    <p>The production companies would submit their proposals, which were assessed by panels before successful applicants were commissioned.</p>
+    <p>In other words, there was an established relationship between public priorities, funding and the stories that eventually made their way onto television.</p>
+    <p>For production companies, this represented an opportunity to secure work in an industry where producing quality local television was expensive. For the State, it offered a way of extending public education beyond government offices and into people’s homes.</p>
+  </div>
+</section>
+
+<section class="on-cyan">
+  <div class="wrap">
+    <p class="intro">But there was an important question beneath this arrangement: when public money is used to finance entertainment, how much influence should the funder have over the content?</p>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <p>It would be too simplistic to suggest that every production company was instructed to reproduce government propaganda. The available historical record does not establish such a blanket arrangement. What it does demonstrate is that educational commissioning was structured around agreed priorities, objectives and messages.</p>
+    <p>That distinction matters.</p>
+    <p>A production company seeking funding for an educational drama was not simply selling an entertaining television concept. It was also presenting a proposal capable of satisfying the educational and social objectives of the institution commissioning or supporting it.</p>
+  </div>
+</section>
+
+<div class="pull-wrap">
+  <div class="wide"><p class="pull">The message was <em>part of the product.</em></p></div>
+</div>
+
+<section>
+  <div class="wrap">
+    <span class="tag">Mixed signals</span>
+    <p>While the national government was facing intense criticism over its HIV/AIDS policies, the country’s television screens were increasingly carrying programmes that encouraged audiences to discuss the disease, understand transmission, challenge stigma and consider testing and treatment.</p>
+    <p>The State’s relationship with educational broadcasting was therefore not simply a matter of communicating one coherent political position. It involved a wider network of public institutions, independent producers, health organisations, international donors and civil society.</p>
+    <p>And some of these organisations were advancing messages that challenged the government’s own approach.</p>
+  </div>
+</section>
+
+<section class="on-red">
+  <div class="wrap">
+    <span class="tag">On screen</span>
+    <h2>Three ways in.</h2>
+    <ul class="tl">
+      <li><b>2000: Soul Buddyz</b>Extended similar conversations to younger audiences. It addressed HIV/AIDS, sexuality, disability, racism and the circumstances affecting children in South African communities.</li>
+      <li><b>2002: Takalani Sesame</b>Introduced Kami, an HIV-positive Muppet. It was an attempt to introduce conversations about HIV and stigma to children at an age when these subjects were often difficult for adults to explain.</li>
+      <li><b>2003: Tsha Tsha</b>Brought HIV/AIDS into a youth drama setting, exploring relationships, sexuality, testing and the realities of growing up in communities affected by the epidemic.</li>
+    </ul>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <p>These productions were not all created under the same funding arrangements. Some involved government support, others relied on international development funding, sponsorships and partnerships.</p>
+    <p>For example, Tsha Tsha was developed jointly by the Centre for AIDS Development, Research and Evaluation and Curious Pictures, with financial support from the United States President’s Emergency Plan for AIDS Relief through USAID.</p>
+    <p>The programmes demonstrate how a public-health crisis created opportunities for a range of production organisations to participate in an expanding educational entertainment industry.</p>
+    <p class="intro" style="margin-top:1.4em;color:var(--yellow)">The television screen was effectively becoming a classroom, although nobody needed to call it one.</p>
+    <p style="margin-top:1.6em">When government departments, public institutions and international development agencies finance television productions, they inevitably have expectations about what the money should achieve. A production company might be required to demonstrate that its programme addresses particular themes, reaches a particular audience and communicates specific educational objectives.</p>
+    <p>This is not necessarily unreasonable. Public money should have a purpose, and institutions funding educational programming are entitled to expect that the programmes fulfil their stated objectives.</p>
+    <p>However, the arrangement creates a potential tension.</p>
+  </div>
+</section>
+
+<section class="radios">
+  <img src="infected-radios.jpg" alt="" aria-hidden="true">
+  <div class="wide">
+    <div class="qs">
+      <p>What happens when the creative direction of a production conflicts with the priorities of the institution financing it?</p>
+      <p>Does a production company have the freedom to challenge the very institution providing its funding? Can writers explore uncomfortable political questions, or must they remain within the boundaries of an approved educational brief?</p>
+      <p>And, perhaps most importantly, how much creative independence can a small production company realistically exercise when its continued survival depends on securing <em>another commission?</em></p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <p>These questions are particularly relevant to the Mbeki years because HIV/AIDS was not merely a public-health issue. It was also a fiercely contested political subject.</p>
+    <p>Perhaps the most remarkable thing about this period was that many of us were simply watching television. We were following characters, relationships and storylines. We were watching people discover their HIV status, dealing with the consequences and learning to navigate a society that was still struggling with fear and prejudice.</p>
+    <p>We were not necessarily thinking about the commissioning briefs, development grants, government subsidies or international funding arrangements that made those programmes possible.</p>
+    <p>Behind the entertainment was an entire ecosystem of public institutions, broadcasters, production companies, NGOs and international development organisations attempting to influence how South Africans understood one of the country’s greatest social challenges.</p>
+    <p>The result was a distinctive period in South African television history. It showed that entertainment could become an instrument of public education, that independent production companies could participate in national development objectives, and that public broadcasting could provide a platform for conversations that were otherwise difficult to initiate.</p>
+    <p>But it also left us with an enduring question about the relationship between money and creative freedom.</p>
+  </div>
+</section>
+
+<section class="on-cream">
+  <div class="wide">
+    <p class="finale">When the State pays for the story, <em>who ultimately gets to decide what the story says?</em></p>
+  </div>
+  <div class="wrap" style="margin-top:3rem">
+    <p>And perhaps that is the most interesting thing to remember about the television of the Mbeki years: while we were watching the stories unfold, there was another story taking place behind the cameras.</p>
+  </div>
+</section>
+
+<div class="bars" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+
+<aside class="sources">
+  <div class="wrap">
+    <h3>Sources</h3>
+    <ol>
+      <li id="fn1"><a href="https://www.theguardian.com/world/2008/nov/26/aids-south-africa">theguardian.com/world/2008/nov/26/aids-south-africa</a></li>
+      <li id="fn2"><a href="https://www.unisa.ac.za/sites/corporate/default/Unisa-History-and-Memory-Project/Personalities/Allpersonalities/Thabo-Mbeki">Unisa History and Memory Project: Thabo Mbeki</a></li>
+      <li id="fn3"><a href="http://news.bbc.co.uk/1/hi/world/africa/924889.stm">news.bbc.co.uk/1/hi/world/africa/924889.stm</a></li>
+      <li id="fn4"><a href="https://www.imdb.com/title/tt0481038/">imdb.com/title/tt0481038</a></li>
+      <li id="fn5"><a href="https://www.croptrust.org/news-events/in-the-media/article/wild-potatoes-offer-new-options-for-east-african-farmers/">Crop Trust: Wild potatoes offer new options for East African farmers</a></li>
+    </ol>
+  </div>
+</aside>
+
+<footer class="end">
+  <div class="wrap">
+    <p>Stay tuned.</p>
+    <a href="https://lmaxsub.github.io/Sub-Culture-Media/">Back to Sub Culture</a>
+  </div>
+</footer>
+
+</body>
+</html>
