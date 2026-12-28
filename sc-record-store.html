@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Discover independent musicians and releases in the Sub Culture Record Store.">
+<title>SC Record Store | Sub Culture</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Work+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css"><link rel="stylesheet" href="sc-creative.css">
+<link rel="icon" type="image/svg+xml" href="logo.svg">
+</head><body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header"><div class="wrap">
+<a class="brand-logo" href="index.html"><img src="logo.svg" alt="Sub Culture" class="brand-logo-img"></a>
+<button class="nav-toggle" aria-expanded="false" aria-controls="main-nav">Menu</button>
+<nav><ul class="main-nav" id="main-nav">
+<li><a href="index.html">Articles</a></li><li><a href="photography.html">Photo &amp; Video</a></li><li><a href="sc-gallery.html">SC Gallery</a></li><li><a href="sc-record-store.html">SC Record Store</a></li><li><a href="downloads.html">Downloads</a></li><li><a href="trivia.html">Daily Trivia</a></li><li><a href="games.html">Games</a></li>
+</ul></nav></div></header>
+<main id="main" class="sc-space">
+
+<section class="sc-hero"><div class="wrap">
+<p class="sc-kicker">Sub Culture presents</p>
+<h1>SC RECORD<br>STORE.</h1>
+<p>A listening room for independent music. Discover new artists, explore releases and find sounds that exist outside the usual rotation.</p>
+<div class="sc-hero-meta"><span class="sc-pill">Independent music</span><span class="sc-pill">Artist profiles</span><span class="sc-pill">New discoveries</span></div>
+</div></section>
+<section class="sc-content"><div class="wrap">
+<div class="sc-note"><strong>Launch preview:</strong> These are display concepts, not real releases. Artist names, cover artwork and audio will appear only after artists submit their material and Sub Culture approves it. We will not publish music without the required rights and permissions.</div>
+<div class="sc-intro"><div><p class="sc-kicker">Browse the shelves</p><h2>Find your frequency.</h2></div><p>Every approved artist will have a profile, release artwork, track information and a listening preview where audio rights and hosting are confirmed.</p></div>
+<div class="sc-filters" role="group" aria-label="Record store categories">
+<button class="sc-filter" data-filter="all" aria-pressed="true">All releases</button>
+<button class="sc-filter" data-filter="hiphop" aria-pressed="false">Hip-hop</button>
+<button class="sc-filter" data-filter="soul" aria-pressed="false">Soul / R&amp;B</button>
+<button class="sc-filter" data-filter="alternative" aria-pressed="false">Alternative</button>
+<button class="sc-filter" data-filter="african" aria-pressed="false">African sounds</button>
+</div>
+<div class="sc-record-grid">
+<article class="sc-record-card" data-category="hiphop"><div class="sc-record-art" role="img" aria-label="Conceptual vinyl record artwork"></div><p class="sc-record-meta">Release slot · Hip-hop</p><h3>First press</h3><p>Artist profile and release details will appear here after approval.</p><div class="sc-record-status">Listening preview: awaiting approved audio</div></article>
+<article class="sc-record-card" data-category="soul"><div class="sc-record-art art-two" role="img" aria-label="Conceptual vinyl record artwork in warm tones"></div><p class="sc-record-meta">Release slot · Soul / R&amp;B</p><h3>Late night notes</h3><p>Artist profile and release details will appear here after approval.</p><div class="sc-record-status">Listening preview: awaiting approved audio</div></article>
+<article class="sc-record-card" data-category="african"><div class="sc-record-art art-three" role="img" aria-label="Conceptual vinyl record artwork in deep green tones"></div><p class="sc-record-meta">Release slot · African sounds</p><h3>Roots &amp; routes</h3><p>Artist profile and release details will appear here after approval.</p><div class="sc-record-status">Listening preview: awaiting approved audio</div></article>
+</div>
+<div class="sc-cta"><div><p class="sc-kicker">For independent artists</p><h2>Put your sound into circulation.</h2><p>Musicians will be able to submit singles, EPs and albums for editorial consideration. Sub Culture will review every release before it appears in the store.</p></div><div class="sc-cta-mark">SIDE A<br>SIDE B</div></div>
+<div class="sc-footer-line"><span>SC RECORD STORE · INDEPENDENT MUSIC DISCOVERY</span><a href="sc-gallery.html">Visit the SC Gallery →</a></div>
+</div></section>
+</main>
+<footer class="site-footer"><div class="wrap"><div class="footer-grid">
+<div><a href="index.html"><img src="logo.svg" alt="Sub Culture" class="footer-logo-img"></a><p>Independent culture. Creative voices. Original work.</p></div>
+<div><h4>Explore</h4><ul><li><a href="index.html">Articles</a></li><li><a href="sc-gallery.html">SC Gallery</a></li><li><a href="sc-record-store.html">SC Record Store</a></li><li><a href="photography.html">Photo &amp; Video</a></li></ul></div>
+<div><h4>Follow</h4><ul><li><a href="https://instagram.com/subxculturex" target="_blank" rel="noopener">Instagram</a></li><li><a href="https://tiktok.com/@subxculturex" target="_blank" rel="noopener">TikTok</a></li><li><a href="https://youtube.com/@subxculturex" target="_blank" rel="noopener">YouTube</a></li></ul></div>
+</div><div class="footer-bottom"><span>© <span id="year"></span> Sub Culture. All rights reserved.</span></div></div></footer>
+<script src="script.js"></script><script>
+(function(){
+ const filters=[...document.querySelectorAll('.sc-filter')],cards=[...document.querySelectorAll('.sc-record-card')];
+ filters.forEach(btn=>btn.addEventListener('click',()=>{filters.forEach(b=>b.setAttribute('aria-pressed','false'));btn.setAttribute('aria-pressed','true');const f=btn.dataset.filter;cards.forEach(card=>card.hidden=!(f==='all'||card.dataset.category===f));}));
+ const year=document.getElementById('year');if(year)year.textContent=new Date().getFullYear();
+})();
+</script></body></html>
